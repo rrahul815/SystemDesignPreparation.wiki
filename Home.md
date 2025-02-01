@@ -61,5 +61,6 @@ Likes on a video, and download
 
 ### High level design
 
+<img src="/diagrams/png/youtube_github.excalidraw.png">
 ![High level diagram of YouTube](/diagrams/png/youtube_github.excalidraw.png)
 # Document Links:
